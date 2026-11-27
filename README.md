@@ -6,7 +6,6 @@ Detailed Python, pandas, numpy, SQL, and Power BI analysis of Germany's public e
 
 ## Key Findings
 
-## Key Findings
 
 Across **119,019 active public charging stations** in Germany (roughly **9,460 MW** of installed capacity and **79.5 kW** average power per station):
 
