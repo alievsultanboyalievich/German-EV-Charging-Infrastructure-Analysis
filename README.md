@@ -6,7 +6,7 @@ Detailed Python, pandas, numpy, SQL, and Power BI analysis of Germany's public e
 
 ## Key Findings
 
-* **Charging Speed Breakdown:** Standard AC chargers (< 50 kW) account for **86,370 stations (72.6%)**, while Ultra-Fast HPC chargers (≥ 150 kW) reach **24,521 stations (20.6%)**—outnumbering 50–149 kW DC Fast chargers (**8,128 stations, 6.8%**) by more than 3-to-1.
+* **Charging Speed Breakdown:** Standard AC chargers (< 50 kW) account for **86,370 stations (72.6%)**, while Ultra-Fast HPC chargers (≥ 150 kW) reach **24,521 stations (20.6%)** outnumbering 50–149 kW DC Fast chargers (**8,128 stations, 6.8%**) by more than 3-to-1.
 * **Regional Capacity Leaders:** **EnBW** leads installed charging capacity in 7 of Germany's 16 federal states, while **Tesla** leads in 4 states and regional/municipal utilities lead in 5 states.
 
 | Charging Speed Tier | Power Threshold | Active Stations | Share of Network |
