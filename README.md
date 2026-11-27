@@ -15,7 +15,7 @@ Detailed Python, pandas, numpy, SQL, and Power BI analysis of Germany's public e
 | **Ultra-Fast HPC** | ≥ 150 kW | 24,521 | 20.6% |
 | **DC Fast** | 50 – 149 kW | 8,128 | 6.8% |
 
-### Top Charging Operators by State (Selected Leaders via SQL `RANK()`)
+### Top Charging Operators by Federal State
 
 | Federal State (*Bundesland*) | #1 Operator | Segment | Active Stations | Installed Capacity (MW) |
 | :--- | :--- | :--- | :---: | :---: |
@@ -28,8 +28,10 @@ Detailed Python, pandas, numpy, SQL, and Power BI analysis of Germany's public e
 | **Hamburg** | Hamburger Energiewerke | Energy Utility | 1,250 | 63.11 MW |
 | **Berlin** | Berliner Stadtwerke | Municipal & Regional | 946 | 26.88 MW |
 
-## Technical Pipeline & Architecture
+## Data Processing & Modeling
 
-1. **Data Cleaning & Classification (`Python` / `Pandas` / `NumPy`):** Parsed semicolon-delimited `Windows-1252` registry records, standardized German comma decimals and 5-digit postal codes, consolidated 11,892 raw operator entries into parent brands, and classified speed tiers via vectorized `np.select()` logic.
-2. **Relational Star Schema & SQL (`SQLite`):** Modeled the cleaned registry into `dim_operators` and `fact_stations` tables and executed multi-table `INNER JOIN` queries with `WITH` CTEs and `RANK() OVER (PARTITION BY state ...)` window functions.
-3. **Interactive BI & DAX (`Power BI Desktop`):** Connected the Star Schema in Model view (`1:*`), built dynamic DAX measures (`Total Capacity (MW)`, `Ultra-Fast HPC Share %`, `Avg Power per Station (kW)`), and created a state-level filled map with operator segment slicers.
+## Methodology
+
+1. **Data Cleaning (`Python` / `Pandas` / `NumPy`):** Parsed the semicolon-delimited `Windows-1252` registry file, converted German comma decimals and 5-digit postal codes, grouped 11,892 raw operator entries under parent brands, and categorized stations into three charging speed tiers based on nominal power (kW).
+2. **Relational Modeling & Queries (`SQLite`):** Split the cleaned dataset into `dim_operators` and `fact_stations` tables, then joined both tables in SQLite using CTEs and `RANK()` window functions to identify the largest operator by installed capacity in each federal state.
+3. **Dashboard & KPIs (`Power BI Desktop`):** Linked both tables in Model view (`1:*`), created DAX measures (`Total Capacity (MW)`, `Ultra-Fast HPC Share %`, `Avg Power per Station (kW)`), and built a state-level filled map with operator segment filters.
