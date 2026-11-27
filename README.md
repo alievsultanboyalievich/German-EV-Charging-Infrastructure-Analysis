@@ -1,6 +1,6 @@
 # German EV Charging Infrastructure & Market Share Analysis
 
-End-to-end Python, SQL, and Power BI analysis of Germany's public electric vehicle charging network across **119,019 operational charging stations**, sourced from the Bundesnetzagentur (*Ladesäulenregister*).
+Detailed Python, pandas, numpy, SQL, and Power BI analysis of Germany's public electric vehicle charging network across **119,019 operational charging stations**, sourced from the Bundesnetzagentur (*Ladesäulenregister*).
 
 ![Power BI Dashboard](ev_charging_dashboard_preview.png)
 
